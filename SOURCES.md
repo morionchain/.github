@@ -8,6 +8,7 @@ stroke colour set. Banners: rendered by gully-ops `stack/org-profiles/render.mjs
 |---|---|---|
 | `profile/assets/gully-labs-dark.svg` | Desktop/GRAPHICS/Gully Labs branding kit (1)/kit/logo/mark-reversed.svg | `fb8954c41543fc9eeb6e365e693ebe16a5baf57cd216ee692baac32fe0392ff3` |
 | `profile/assets/gully-labs-light.svg` | Desktop/GRAPHICS/Gully Labs branding kit (1)/kit/logo/mark-color.svg | `74eda59d5c4f0e12df9470fa818f549fb8e05c8ac94aca9da8bdbff65ce24cf6` |
+| `profile/assets/social/telegram.svg` | git:gully-ops:origin/main:sites/routerhouse/src/marks/social/telegram.svg | `85059d5e5bf7bda91ebab30664993c49867a26be6b947834aca16c846581766a` |
 | `profile/assets/social/x-white.png` | git:gully-ops:origin/main:sites/routerhouse/src/marks/social/x-white.png | `e6ded464fddabf4dca2e4249e04558bef8e8681477022520db03259139d52a0e` |
 | `profile/assets/social/x-black.png` | git:gully-ops:origin/main:sites/routerhouse/src/marks/social/x-black.png | `bd95568509bfd8ce86c70cbee7a9b6059ed6833fcc5d02862252816c341ffde1` |
 | banner and avatar art (lockup-dark.svg) | gully-protocol/design/morion-brand-2026-12-16/kit/logo/morion-lockup-horizontal-on-dark.svg | `7137d13a04c4d03d7c06ca0be67d0b083b0e4452ac63dbd31041d9ec9ca150f3` |
